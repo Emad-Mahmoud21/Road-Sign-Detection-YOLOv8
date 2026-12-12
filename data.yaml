@@ -1,0 +1,10 @@
+path: /kaggle/working/ROAD_SIGN_SPLIT
+train: train/images
+val: val/images
+test: test/images
+nc: 4
+names:
+- crosswalk
+- speedlimit
+- stop
+- trafficlight
